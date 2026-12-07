@@ -1,5 +1,3 @@
-![Top MuseAi Projects GitLab banner](https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Top-MuseAi-Projects-GitLab&fontSize=42&fontColor=ffffff&animation=fadeIn)
-
 # Top-MuseAi-Projects-GitLab
 
 ![Top Muse AI GitLab Projects hero image](assets/hero.jpg)
