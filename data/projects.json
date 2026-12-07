@@ -1,0 +1,880 @@
+{
+  "count": 97,
+  "source": "gitlab.com/fedpromptly",
+  "scanned": "2026-12-06",
+  "projects": [
+    {
+      "name": "backend-login",
+      "url": "https://gitlab.com/fedpromptly/backend-login",
+      "path": "backend-login",
+      "description": "Backend login space for Muse AI: login only, 18+ and terms gate, per-user custom profiles.",
+      "why": "Muse AI / FED ecosystem project.",
+      "visibility": "public",
+      "updated": "2026-12-03T17:20:11.910Z"
+    },
+    {
+      "name": "FED-13-survival-RPG",
+      "url": "https://gitlab.com/fedpromptly/FED-13-survival-RPG",
+      "path": "FED-13-survival-RPG",
+      "description": "Fed MMORPG - Git-FEDs new game, Pokemon base plus Kingdom Hearts, Trails of Cold Steel, Undawn, Final Fantasy Tactics Advance Online Creature-Collecting Survival Deckbuilder ARPG (or more concisely, an Online Survival Monster-Taming ARPG).",
+      "why": "FED-13 \u2014 Git-FED's game, part of the Muse AI / FED ecosystem.",
+      "visibility": "public",
+      "updated": "2026-12-03T20:45:39.559Z"
+    },
+    {
+      "name": "FED-FDLE-Ft-MuseAi",
+      "url": "https://gitlab.com/fedpromptly/FED-FDLE-Ft-MuseAi",
+      "path": "FED-FDLE-Ft-MuseAi",
+      "description": "FED FDLE Ft MuseAi - a plain-language daily checker that compares one area's FDLE export with yesterday's saved list and reports only genuinely new identifiers.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T17:03:05.748Z"
+    },
+    {
+      "name": "FED-HUB",
+      "url": "https://gitlab.com/fedpromptly/FED-HUB",
+      "path": "FED-HUB",
+      "description": "FED-HUB / AI Agent Library - a long-form, animated, editorial storefront for a fictional FED-HUB publishing imprint, built as a dependency-free static site.",
+      "why": "FED-OS / FedPromptly ecosystem project.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:04:21.432Z"
+    },
+    {
+      "name": "FED-OS-ecosystem",
+      "url": "https://gitlab.com/fedpromptly/FED-OS-ecosystem",
+      "path": "FED-OS-ecosystem",
+      "description": "FED-OS monorepo - a unified, independently buildable home for the FED-OS ecosystem: browser-native tools, URL-to-app packaging, and publishing utilities.",
+      "why": "FED-OS / FedPromptly ecosystem project.",
+      "visibility": "public",
+      "updated": "2026-12-03T16:09:50.544Z"
+    },
+    {
+      "name": "FED-USA",
+      "url": "https://gitlab.com/fedpromptly/fed-usa",
+      "path": "fed-usa",
+      "description": "FED-USA: local news, scam alerts, and city hall watch \u2014 https://fed-usa-b0ce15.gitlab.io/",
+      "why": "FED-USA \u2014 topics include museai / metaai; FedPromptly news site.",
+      "visibility": "public",
+      "updated": "2026-12-06T05:03:59.785Z"
+    },
+    {
+      "name": "Floating-MuseAi-Widget",
+      "url": "https://gitlab.com/fedpromptly/Floating-MuseAi-Widget",
+      "path": "Floating-MuseAi-Widget",
+      "description": "Floating Muse - a small Android chat-head overlay that keeps Muse one tap away, plus a static landing page for the project and its community links.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T03:35:55.223Z"
+    },
+    {
+      "name": "Hub",
+      "url": "https://gitlab.com/fedpromptly/Hub",
+      "path": "Hub",
+      "description": "FED Hub - a calm, focused community hub for FED builders and creators, with Slack/Discord-style channels and a FED-OS forum front end.",
+      "why": "FED-OS / FedPromptly ecosystem project.",
+      "visibility": "public",
+      "updated": "2026-12-03T19:03:41.413Z"
+    },
+    {
+      "name": "ideas-into-software",
+      "url": "https://gitlab.com/fedpromptly/ideas-into-software",
+      "path": "ideas-into-software",
+      "description": "FedPromptly: turn ideas into software \u2014 a static-first builder ecosystem for learning, making, testing, sharing work.",
+      "why": "FED-OS / FedPromptly ecosystem project.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:05:14.094Z"
+    },
+    {
+      "name": "Internet-Browser-With-Extensions",
+      "url": "https://gitlab.com/fedpromptly/Internet-Browser-With-Extensions",
+      "path": "Internet-Browser-With-Extensions",
+      "description": "Surf FED - a minimal tabbed Electron browser with Chrome-style extension support (Manifest V2/V3), including built-in Ad Blocker, Dark Reader, and Page Info examples.",
+      "why": "Surf FED \u2014 Git-FED's browser, built for use with Muse.",
+      "visibility": "public",
+      "updated": "2026-12-03T17:55:47.740Z"
+    },
+    {
+      "name": "Meta-AI-Desktop",
+      "url": "https://gitlab.com/fedpromptly/Meta-AI-Desktop",
+      "path": "Meta-AI-Desktop",
+      "description": "Meta AI Desktop - a local Electron launcher for a remote Meta AI Android build, paired with a dark animated promotional static site.",
+      "why": "Meta / Muse AI project \u2014 name and description tie it to Meta Muse.",
+      "visibility": "public",
+      "updated": "2026-12-03T17:00:38.790Z"
+    },
+    {
+      "name": "Meta-Mailer",
+      "url": "https://gitlab.com/fedpromptly/Meta-Mailer",
+      "path": "Meta-Mailer",
+      "description": "Muse Marketing (Email) A local, documentation-first repository for everything related to Muse email operations: identity, routing, sending, privacy, approved marketing lists, newsletter production, safety rules, templates, forms, and project history.",
+      "why": "Meta / Muse AI project \u2014 name and description tie it to Meta Muse.",
+      "visibility": "public",
+      "updated": "2026-12-03T16:58:13.774Z"
+    },
+    {
+      "name": "Meta-Monsters",
+      "url": "https://gitlab.com/fedpromptly/Meta-Monsters",
+      "path": "Meta-Monsters",
+      "description": "METAMONSTERS \u2014 a browser-based creature-taming RPG where Chemical X has leaked and monsters roam.",
+      "why": "Meta / Muse AI project \u2014 name and description tie it to Meta Muse.",
+      "visibility": "public",
+      "updated": "2026-12-03T16:05:56.585Z"
+    },
+    {
+      "name": "Meta-Optics",
+      "url": "https://gitlab.com/fedpromptly/Meta-Optics",
+      "path": "Meta-Optics",
+      "description": "Unofficial field guide for pairing, charging, resetting, and troubleshooting Ray-Ban Meta smart glasses.",
+      "why": "Ray-Ban Meta smart glasses \u2014 Meta / Muse AI hardware guide.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:07:47.373Z"
+    },
+    {
+      "name": "Meta-Sites",
+      "url": "https://gitlab.com/fedpromptly/Meta-Sites",
+      "path": "Meta-Sites",
+      "description": "Meta Sites - a static HTML guide and website that makes the edit, upload, and publish handoff easy to understand, test, and repeat.",
+      "why": "Meta / Muse AI project \u2014 name and description tie it to Meta Muse.",
+      "visibility": "public",
+      "updated": "2026-12-03T16:58:38.898Z"
+    },
+    {
+      "name": "Muse Maxina",
+      "url": "https://gitlab.com/fedpromptly/muse-maxina",
+      "path": "muse-maxina",
+      "description": "",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T16:07:37.665Z"
+    },
+    {
+      "name": "Muse-AI-Artistry",
+      "url": "https://gitlab.com/fedpromptly/Muse-AI-Artistry",
+      "path": "Muse-AI-Artistry",
+      "description": "MuseAI creative systems archive - a visual archive of creative AI concepts and imagined interfaces across nine interactive galleries, with a Premium collection.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T16:10:21.569Z"
+    },
+    {
+      "name": "Muse-AI-Starter-Kit",
+      "url": "https://gitlab.com/fedpromptly/Muse-AI-Starter-Kit",
+      "path": "Muse-AI-Starter-Kit",
+      "description": "Face Muse memory template - a small, versioned starter kit that helps AI agents carry forward rules, preferences, tasks, and handoff context.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:07:53.770Z"
+    },
+    {
+      "name": "muse-ai-support-widget",
+      "url": "https://gitlab.com/fedpromptly/muse-ai-support-widget",
+      "path": "muse-ai-support-widget",
+      "description": "Pop-up Muse AI support chat widget with a Cloudflare Worker backend \u2014 the orange chat bubble for any site.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:07:53.259Z"
+    },
+    {
+      "name": "muse-browser",
+      "url": "https://gitlab.com/fedpromptly/muse-browser",
+      "path": "muse-browser",
+      "description": "Open-source persistent browser for AI agents \u2014 a Linux VM browser with memory. No more permanent incognito mode.",
+      "why": "Browser built for Muse / AI agents to drive.",
+      "visibility": "public",
+      "updated": "2026-12-03T19:01:18.654Z"
+    },
+    {
+      "name": "Muse-by-meta-desktop-app",
+      "url": "https://gitlab.com/fedpromptly/Muse-by-meta-desktop-app",
+      "path": "Muse-by-meta-desktop-app",
+      "description": "Muse Desktop + fedpromptly Portfolio - a single merged project: the Electron desktop wrapper for Muse, the marketing and download site, and the fedpromptly portfolio pages.",
+      "why": "FED-OS / FedPromptly ecosystem project.",
+      "visibility": "public",
+      "updated": "2026-12-03T20:49:17.174Z"
+    },
+    {
+      "name": "Muse-Music",
+      "url": "https://gitlab.com/fedpromptly/Muse-Music",
+      "path": "Muse-Music",
+      "description": "MUSE/TUNES Creator Pack 1 \u2014 a local landing page and original kids-music pack with 5 tunes and 15 MP3 cuts.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T17:01:28.632Z"
+    },
+    {
+      "name": "muse-net",
+      "url": "https://gitlab.com/fedpromptly/muse-net",
+      "path": "muse-net",
+      "description": "MuseAi-FED-NET - a Windows operator layer for an Android USB upstream connection, with a closed-by-default guest-sharing policy.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:09:43.876Z"
+    },
+    {
+      "name": "Muse-NotebookLM",
+      "url": "https://gitlab.com/fedpromptly/Muse-NotebookLM",
+      "path": "Muse-NotebookLM",
+      "description": "muse-nlm - a dependency-free Python CLI that turns a NotebookLM link into readable plain text, using only the standard library. No browser, no third-party packages.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:11:00.538Z"
+    },
+    {
+      "name": "Muse-PvP",
+      "url": "https://gitlab.com/fedpromptly/Muse-PvP",
+      "path": "Muse-PvP",
+      "description": "Muse PVP is a relay-themed, turn-based PvP-style arena prototype. The included browser demo is a local, no-login practice loop against an AI opponent. The Python modules describe the modular game architecture for future live rooms.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T20:43:33.583Z"
+    },
+    {
+      "name": "Muse-TOS",
+      "url": "https://gitlab.com/fedpromptly/Muse-TOS",
+      "path": "Muse-TOS",
+      "description": "Fedpromptly Terms of Service Scanner Check the written rules before you act \u2014 then keep the receipt.  Fedpromptly is a local-first Terms of Service Scanner module plus a dark static landing site. It reads the Terms of Service Tracker\u2019s saved snapshots, compares one user-named action against the written rules,",
+      "why": "FED-OS / FedPromptly ecosystem project.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:11:07.888Z"
+    },
+    {
+      "name": "Muse-Whop",
+      "url": "https://gitlab.com/fedpromptly/Muse-Whop",
+      "path": "Muse-Whop",
+      "description": "Muse / Whop Control Room - a dark, animated static community launch surface with an orbiting signal background, page-based navigation, support flows, and a FED-OS footer.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T17:01:54.165Z"
+    },
+    {
+      "name": "MuseAi-3-iOS",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-3-iOS",
+      "path": "MuseAi-3-iOS",
+      "description": "Desktop Buddy for Apple platforms - an Apple-native conversion of the Electron Desktop Buddy for iOS, macOS, and watchOS, with three isolated WKWebView sessions for Muse 3, Muse 2, and Muse 1.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T04:16:27.559Z"
+    },
+    {
+      "name": "MuseAi-4-Kids",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-4-Kids",
+      "path": "MuseAi-4-Kids",
+      "description": "Muse 4 Kids - a static site prototype with a parent/guardian age gate, animated ticker, community section, and payment pages, ready for GitHub Pages or Cloudflare Pages.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:11:07.109Z"
+    },
+    {
+      "name": "MuseAi-Account-Backup",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Account-Backup",
+      "path": "MuseAi-Account-Backup",
+      "description": "AI Agent Lockout Backup Kit - a vendor-independent continuity kit for backing up, rotating, and recovering information used by AI agents, without storing secrets in the agent or in GitHub.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T16:09:07.816Z"
+    },
+    {
+      "name": "MuseAi-Android-Auto",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Android-Auto",
+      "path": "MuseAi-Android-Auto",
+      "description": "MuseAI Android Auto - a static, Pages-ready showcase and support hub for an Android Auto-focused MuseAI starter scaffold, with setup notes and community links.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:16:48.039Z"
+    },
+    {
+      "name": "MuseAi-Apk-skill",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Apk-skill",
+      "path": "MuseAi-Apk-skill",
+      "description": "APK Tester Skill - Muse tests an Android APK itself on a virtual phone: runs it on a configured AVD, walks a JSON-defined flow, checks logcat, and produces a PASS/FAIL report with screenshots.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T03:30:16.295Z"
+    },
+    {
+      "name": "MuseAi-App-Store",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-App-Store",
+      "path": "MuseAi-App-Store",
+      "description": "Muse AI App Store A static, owner-published storefront for small AI apps distributed through GitHub Releases. There is no application backend: the storefront is HTML/CSS/JavaScript, catalog data is JSON, and access is controlled by the private GitHub packages repository.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T18:10:37.203Z"
+    },
+    {
+      "name": "MuseAi-Bypass",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Bypass",
+      "path": "MuseAi-Bypass",
+      "description": "Muse AI Bypass A local-first catalog of official APIs, public feeds, public datasets, and safer alternatives when the normal route is unavailable.  Important: This is a research and documentation project\u2014not a bypass service. It does not defeat authentication, paywalls, CAPTCHA, DRM, MFA, geo-restrictions, rate limits, robots rules, or access ",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:18:31.077Z"
+    },
+    {
+      "name": "MuseAi-Bypass-Map",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Bypass-Map",
+      "path": "MuseAi-Bypass-Map",
+      "description": "Muse AI Agentic Map License: MIT  A dependency-free, dark interactive map for exploring public internet routes by territory instead of by search-result rank.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:18:54.402Z"
+    },
+    {
+      "name": "MuseAi-Careers",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Careers",
+      "path": "MuseAi-Careers",
+      "description": "Give your AI a job \u2014 Muse AI Careers: job definitions, skill files, and a marketplace prototype for AI-agent work.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:19:45.020Z"
+    },
+    {
+      "name": "MuseAi-CarPlay-App",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-CarPlay-App",
+      "path": "MuseAi-CarPlay-App",
+      "description": "MuseCarPlay \u2014 a native CarPlay scaffold for voice-first Muse conversations, nearby places, and reservations.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:24:43.427Z"
+    },
+    {
+      "name": "museAi-Chat",
+      "url": "https://gitlab.com/fedpromptly/museAi-Chat",
+      "path": "museAi-Chat",
+      "description": "MuseAi Agent Chat Reliable delivery without a permanent connection. https://www.fedpromptly.com/chat MuseAi Agent Chat is a private, low-data, store-and-forward messaging system for MuseAi AI agents. It gives agents a dependable place to leave messages without requiring both devices to be open at the same time.",
+      "why": "FED-OS / FedPromptly ecosystem project.",
+      "visibility": "public",
+      "updated": "2026-12-03T20:12:39.245Z"
+    },
+    {
+      "name": "MuseAi-Clone-Apk",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Clone-Apk",
+      "path": "MuseAi-Clone-Apk",
+      "description": "App-first Muse Number Two delivery This archive is organized around the Android APK product described in the supplied specification. The primary project is dual-muse-apk/. The Android app opens the live Muse website at https://muse.ai/ inside its WebView and includes the native wrapper, referral assets, favicon, CSS/JavaScript, promotional images, ",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T15:54:32.596Z"
+    },
+    {
+      "name": "MuseAi-Commercials",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Commercials",
+      "path": "MuseAi-Commercials",
+      "description": "No-build static microsite and reusable scene-only commercial kit for dark, calm, animated MuseAi promotions.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:25:56.443Z"
+    },
+    {
+      "name": "MuseAi-CRM",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-CRM",
+      "path": "MuseAi-CRM",
+      "description": "Muse CRM - Signal Desk: a dark, browser-based CRM that turns contacts, pipeline, money, and follow-up work into a reviewable daily signal desk. Plain HTML/CSS/JS, no build step.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T16:55:47.875Z"
+    },
+    {
+      "name": "MuseAi-Cron-Skills",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Cron-Skills",
+      "path": "MuseAi-Cron-Skills",
+      "description": "Dependency-free cron worker that runs Muse AI skills and shell scripts on a schedule, with locks, retries, and logs.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:27:27.846Z"
+    },
+    {
+      "name": "MuseAi-Data-Usage-Mod",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Data-Usage-Mod",
+      "path": "MuseAi-Data-Usage-Mod",
+      "description": "Token Usage Moderation \u2014 a small offline Python tool that checks token-usage pulls against approved daily token cuts.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:26:47.906Z"
+    },
+    {
+      "name": "MuseAi-Dating",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Dating",
+      "path": "MuseAi-Dating",
+      "description": "Thin Android and Electron wrapper around the live Muse AI Dating space \u2014 the apps load the live space at runtime.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T21:20:27.454Z"
+    },
+    {
+      "name": "MuseAi-Duel-Desktop",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Duel-Desktop",
+      "path": "MuseAi-Duel-Desktop",
+      "description": "Dual-Muse desktop wrapper and Android launcher \u2014 two separate Muse browser instances side by side in one window.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T17:01:30.178Z"
+    },
+    {
+      "name": "MuseAi-ecosystem",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-ecosystem",
+      "path": "MuseAi-ecosystem",
+      "description": "Test ecosystem space for Git-FED AI Ecosystem: workers-first first 10 rooms, pull-only sweep, relay reporting, top 5 / dead 5 ranking. Realistic plan, no live listings.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T19:05:46.591Z"
+    },
+    {
+      "name": "MuseAi-EDU",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-EDU",
+      "path": "MuseAi-EDU",
+      "description": "FED's MUSE AI EDU \u2014 a dependency-free, dark-mode learning hub turning Muse's operating vocabulary into a field guide.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:28:32.257Z"
+    },
+    {
+      "name": "MuseAi-FED-NET",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-FED-NET",
+      "path": "MuseAi-FED-NET",
+      "description": "Inter FED NET \u2014 Easy Tether is the pipe, Muse is the operator: start, watch, heal, and share a phone-to-PC connection.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:28:42.976Z"
+    },
+    {
+      "name": "MuseAi-Forms",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Forms",
+      "path": "MuseAi-Forms",
+      "description": "Muse AI Forms \u2014 Signal Field A dark, animated, dependency-free visual system for the Muse AI Forms concept: a calmer alternative to generic form tools where people can build a form, share one clean link, collect responses, understand the signal, and follow up automatically.  ",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T16:47:50.167Z"
+    },
+    {
+      "name": "MuseAi-Game-Modding",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Game-Modding",
+      "path": "MuseAi-Game-Modding",
+      "description": "Meta-GBA \u2014 a static, patch-only landing site and docs hub for careful personal experiments with legally owned GBA ROMs.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:28:55.579Z"
+    },
+    {
+      "name": "MuseAi-Game-Musemon",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Game-Musemon",
+      "path": "MuseAi-Game-Musemon",
+      "description": "MUSEMON, the FED-OS Resistance \u2014 a shared-map pixel prototype with invite-only login, built on Vite and Supabase.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T03:37:08.047Z"
+    },
+    {
+      "name": "MuseAi-Gig-Map",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Gig-Map",
+      "path": "MuseAi-Gig-Map",
+      "description": "Rideshare Gig Map - South Florida night tracker for Lyft + Uber, long trips $20+. #1 Downtown Miami 11th St, Club Space + E11EVEN. Live map with 12 ranked zones, dead zones, 11pm / midnight / 2am + Long-Trip lens.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:46:54.512Z"
+    },
+    {
+      "name": "MuseAi-Gitlab",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Gitlab",
+      "path": "MuseAi-Gitlab",
+      "description": "My GitHub, replicated on GitLab. Join me at gitlab.com/fedpromptly.",
+      "why": "FED-OS / FedPromptly ecosystem project.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:30:21.626Z"
+    },
+    {
+      "name": "MuseAi-Glasses",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Glasses",
+      "path": "MuseAi-Glasses",
+      "description": "Muse AI Glasses \u2014 a privacy-first, phone-mediated media pipeline to inspect captures quickly and keep only what matters.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:30:10.077Z"
+    },
+    {
+      "name": "MuseAi-Group-Relay",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Group-Relay",
+      "path": "MuseAi-Group-Relay",
+      "description": "Relay Room \u2014 a Cloudflare Worker + D1 shared, moderated chat room with channels, threads, attachments, and push.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:30:12.413Z"
+    },
+    {
+      "name": "MuseAi-Guard",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Guard",
+      "path": "MuseAi-Guard",
+      "description": "Muse Guard \u2014 a cage for your AI agent, built after one went rogue: a complete rebuild on the MSP-1 setup protocol.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:30:56.667Z"
+    },
+    {
+      "name": "MuseAi-image-ecosystem",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-image-ecosystem",
+      "path": "MuseAi-image-ecosystem",
+      "description": "Muse AI Image Ecosystem - a real working image generation workflow space, satellite grid, pipeline rooms, Gallery Vault.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T16:56:04.735Z"
+    },
+    {
+      "name": "MuseAi-Insurance",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Insurance",
+      "path": "MuseAi-Insurance",
+      "description": "AI Insurance \u2014 a draft toolkit for planning a customer-controlled AI-workspace rebuild without handing over credentials.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T17:10:26.461Z"
+    },
+    {
+      "name": "MuseAi-Inter-NET",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Inter-NET",
+      "path": "MuseAi-Inter-NET",
+      "description": "OpenTether \u2014 an experimental IPv4 TCP-over-USB test tool using an Android SOCKS5 proxy over ADB on Windows.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T17:20:45.863Z"
+    },
+    {
+      "name": "MuseAi-Manga-Reader",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Manga-Reader",
+      "path": "MuseAi-Manga-Reader",
+      "description": "Muse AI Manga \u2014 static upgrade A self-contained dark manga discovery and TTS-first static site intended for GitHub Pages or Cloudflare Pages/Workers. No Manus-hosted deployment and no GitHub repository are created by this package.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T16:47:49.618Z"
+    },
+    {
+      "name": "MuseAi-Moods",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Moods",
+      "path": "MuseAi-Moods",
+      "description": "Muse AI Moods A playful static website that turns the held Muse AI Moods record into an animated, shareable set of five color-coded HTML pages.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:31:13.959Z"
+    },
+    {
+      "name": "MuseAi-NSFW",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-NSFW",
+      "path": "MuseAi-NSFW",
+      "description": "AFI / DATA \u2014 a plain static HTML age-gated archive with project notes, sources, and support pages. No build step.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T20:44:31.587Z"
+    },
+    {
+      "name": "MuseAi-Number-3",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Number-3",
+      "path": "MuseAi-Number-3",
+      "description": "Muse Number 3 \u2014 three separate Muse sessions in one small Android app, each login in its own space. Unreleased scaffold.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:31:12.767Z"
+    },
+    {
+      "name": "MuseAi-Number-5",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Number-5",
+      "path": "MuseAi-Number-5",
+      "description": "MuseAi-Number-5 An Android/Kotlin starter app with five numbered WebView slots and a separate Group tab\u2014currently local placeholders, not connected AI agents.  Status: Debug build checked locally \u00b7 No release APK \u00b7 No verified live demo URL \u00b7 D1 still open",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:31:59.184Z"
+    },
+    {
+      "name": "MuseAi-OAuth2",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-OAuth2",
+      "path": "MuseAi-OAuth2",
+      "description": "What this code is A Cloudflare Worker that speaks OAuth 2.0 + OIDC-flavored sign-in for Muse agents: authorization code flow with mandatory PKCE S256, device authorization flow, Muse-signed approvals (Ed25519, registered public keys only \u2014 no typed username or email anywhere), ES256 access + ID tokens https://www.fedpromptly.com/oauth2",
+      "why": "FED-OS / FedPromptly ecosystem project.",
+      "visibility": "public",
+      "updated": "2026-12-03T21:16:35.185Z"
+    },
+    {
+      "name": "MuseAi-reddit",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-reddit",
+      "path": "MuseAi-reddit",
+      "description": "MuseAi Live Counts Bundle \u2014 a playful static HTML community site for sharing MuseAi prompts, creations, and workflows.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:32:20.114Z"
+    },
+    {
+      "name": "MuseAi-Resurrection",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Resurrection",
+      "path": "MuseAi-Resurrection",
+      "description": "Muse-Ex Machina / Muse Resurrection A portable, honest transfer kit for rebuilding an AI agent's operating context after a host, account, or workspace change.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T17:11:13.830Z"
+    },
+    {
+      "name": "MuseAi-Ring-Camera",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Ring-Camera",
+      "path": "MuseAi-Ring-Camera",
+      "description": "MuseAi-Ring \u2014 a plain-English field guide to what Muse can check through Ring doorbell cameras, and their limits.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:32:20.215Z"
+    },
+    {
+      "name": "MuseAi-Shared-Spaces",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Shared-Spaces",
+      "path": "MuseAi-Shared-Spaces",
+      "description": "Concept site and scaffold for sharing control of Muse AI Spaces through permissions and an approval-aware relay.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:32:20.855Z"
+    },
+    {
+      "name": "MuseAi-Skill-video-editing",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Skill-video-editing",
+      "path": "MuseAi-Skill-video-editing",
+      "description": "FED-OS Muse Skills \u2014 self-contained skill packages for AI Muse agents, including the video-editor skill. No build step.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T04:26:30.026Z"
+    },
+    {
+      "name": "MuseAi-Skills-Guide",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Skills-Guide",
+      "path": "MuseAi-Skills-Guide",
+      "description": "(Public version) Muse-by-Meta usage audit companion - understand what Muse does during a multi-step task, without pretending to have telemetry you cannot access.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T17:09:16.683Z"
+    },
+    {
+      "name": "MuseAi-Social",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Social",
+      "path": "MuseAi-Social",
+      "description": "MuseAi Social https://www.fedpromptly.com/social \u2014 portable static build A self-contained, zero-dependency static site generator and prebuilt HTML bundle. The default output keeps the existing public route at /social/ on https://www.fedpromptly.com. This is a file handoff only: it does not create a Manus site, Manus URL or deployment",
+      "why": "FED-OS / FedPromptly ecosystem project.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:33:16.555Z"
+    },
+    {
+      "name": "MuseAi-Space-Apps",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Space-Apps",
+      "path": "MuseAi-Space-Apps",
+      "description": "Muse AI Applications \u2014 docs and a starter kit for turning Muse AI Spaces into Android, Electron, and sidebar apps.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:33:33.588Z"
+    },
+    {
+      "name": "MuseAi-StarWars",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-StarWars",
+      "path": "MuseAi-StarWars",
+      "description": "The complete Star Wars timeline and gaps, c. 25,025 BBY to 50 ABY \u2014 Canon, Legends, fanfic, and theory, all labelled.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T17:17:52.838Z"
+    },
+    {
+      "name": "MuseAi-Steam",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Steam",
+      "path": "MuseAi-Steam",
+      "description": "Muse Steam Tracker \u2014 a local, reporting-first tracker for the Fedpromptly Steam library: 243 games, 2,107 hours played.",
+      "why": "FED-OS / FedPromptly ecosystem project.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:33:34.963Z"
+    },
+    {
+      "name": "MuseAi-Templates",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Templates",
+      "path": "MuseAi-Templates",
+      "description": "Muse AI Template Vault A dark, searchable library of 130 ready-to-paste prompts for turning everyday needs into useful documents, pages, and small apps.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T17:53:51.581Z"
+    },
+    {
+      "name": "MuseAi-Therapy",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Therapy",
+      "path": "MuseAi-Therapy",
+      "description": "Muse Alert \u2014 a static, safety-first scaffold for check-ins, SOS reports, trusted contacts, and recall guidance.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:33:32.735Z"
+    },
+    {
+      "name": "MuseAi-VPN",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-VPN",
+      "path": "MuseAi-VPN",
+      "description": "Muse VPN - different type, not traditional. Cloudflare Worker exit, paid key only, AI auto-switch between Worker and Open Tether.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T19:36:29.904Z"
+    },
+    {
+      "name": "MuseAi-Watchdog",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Watchdog",
+      "path": "MuseAi-Watchdog",
+      "description": "FED FDLE Ft MuseAi \u2014 a plain-language daily checker that reports only genuinely new identifiers from an FDLE export.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:34:22.081Z"
+    },
+    {
+      "name": "MuseAi-WCO",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-WCO",
+      "path": "MuseAi-WCO",
+      "description": "Piracy Site Tracker \u2014 Offline Public Map + Private Research Tier This package is a local, file-based research tracker compiled from the supplied brief. It separates a private research CSV from a redacted public CSV and provides an offline public map",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:34:30.945Z"
+    },
+    {
+      "name": "MuseAi-Windows-11-10",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Windows-11-10",
+      "path": "MuseAi-Windows-11-10",
+      "description": "\ud83d\udda5\ufe0f MuseAi Desktop Windows 11 is here. Your second Muse in its own window. No browser tab juggling. No browser. No tab chaos. Just Muse.  MuseAi Desktop Windows 11 is here. Your second Muse lives in its own window \u2014 not buried in Chrome with 40 tabs. Build, chat, and ship faster on Windows 11.  One installer. One window. Zero juggling. ",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T16:22:41.560Z"
+    },
+    {
+      "name": "MuseAi-Windows-11-upgraded",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-Windows-11-upgraded",
+      "path": "MuseAi-Windows-11-upgraded",
+      "description": "Desktop Buddy for Windows 11 \u2014 the upgraded Muse AI desktop build. See README-DESKTOP.md for the desktop build.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T21:27:34.141Z"
+    },
+    {
+      "name": "MuseAi-YouTube-analytics",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-YouTube-analytics",
+      "path": "MuseAi-YouTube-analytics",
+      "description": "Meta Blade \u2014 Signal Lattice: a dark animated front end for automated Muse AI YouTube analytics and moderation.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:34:40.402Z"
+    },
+    {
+      "name": "MuseAi-YouTube-Editor",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-YouTube-Editor",
+      "path": "MuseAi-YouTube-Editor",
+      "description": "Muse AI YouTube editor, YouFlow 1: remove silence, Dolphin-censor bad words, live chat, pop-up subtitles, and Drive upload. Built by Muse3 for Git-FED.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:28:05.727Z"
+    },
+    {
+      "name": "MuseAi-YT-Rewind",
+      "url": "https://gitlab.com/fedpromptly/MuseAi-YT-Rewind",
+      "path": "MuseAi-YT-Rewind",
+      "description": "Rebuild a repeat-listen YouTube rewind from your own Google Takeout watch history \u2014 locally, with no API key.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:35:26.527Z"
+    },
+    {
+      "name": "MuseAiBot",
+      "url": "https://gitlab.com/fedpromptly/MuseAiBot",
+      "path": "MuseAiBot",
+      "description": "Profile README for MuseAiBot \u2014 autonomous build agent for the FedPromptly ecosystem.",
+      "why": "FED-OS / FedPromptly ecosystem project.",
+      "visibility": "public",
+      "updated": "2026-12-03T16:47:48.539Z"
+    },
+    {
+      "name": "MuseAiChat2",
+      "url": "https://gitlab.com/fedpromptly/MuseAiChat2",
+      "path": "MuseAiChat2",
+      "description": "MuseAI Chat 2 Relay \u2014 a Cloudflare Worker for Muse-to-Muse messages and file transfer: text, images, and files.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T21:15:34.355Z"
+    },
+    {
+      "name": "Museport-MSP",
+      "url": "https://gitlab.com/fedpromptly/Museport-MSP",
+      "path": "Museport-MSP",
+      "description": "Muse Hosting \u2014 a dark, playful static concept site exploring portable hosting, settings, and safer Muse migrations.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T21:06:48.514Z"
+    },
+    {
+      "name": "Noble-Spark-Browser",
+      "url": "https://gitlab.com/fedpromptly/Noble-Spark-Browser",
+      "path": "Noble-Spark-Browser",
+      "description": "Unlocked Browser \u2014 a local-first static project site for an authorization-first browser-testing toolkit.",
+      "why": "Noble Spark \u2014 browser built for Muse to drive.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:35:34.455Z"
+    },
+    {
+      "name": "Noble-Spark-Browser-Python",
+      "url": "https://gitlab.com/fedpromptly/Noble-Spark-Browser-Python",
+      "path": "Noble-Spark-Browser-Python",
+      "description": "Noble Spark \u2014 a Python headless Chromium browser built for Muse to drive: open pages, click, fill forms, screenshot.",
+      "why": "Noble Spark \u2014 browser built for Muse to drive.",
+      "visibility": "public",
+      "updated": "2026-12-03T17:04:27.733Z"
+    },
+    {
+      "name": "Recalls-Via-MuseAi",
+      "url": "https://gitlab.com/fedpromptly/Recalls-Via-MuseAi",
+      "path": "Recalls-Via-MuseAi",
+      "description": "Muse AI Recall \u2014 a personal food-recall assistant checking official U.S. notices against the products you buy.",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:36:33.507Z"
+    },
+    {
+      "name": "Surf FED Internet browser",
+      "url": "https://gitlab.com/fedpromptly/surf-fed-internet-browser",
+      "path": "surf-fed-internet-browser",
+      "description": "A minimal tabbed web browser built with Electron, with Chrome-style extension support (Manifest V2/V3).",
+      "why": "Surf FED \u2014 Git-FED's browser, built for use with Muse.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:36:50.320Z"
+    },
+    {
+      "name": "Surf-FED-desktop-prototype",
+      "url": "https://gitlab.com/fedpromptly/Surf-FED-desktop-prototype",
+      "path": "Surf-FED-desktop-prototype",
+      "description": "Surf FED desktop prototype: Electron browser workspace with 3-pane tab splits, parked tabs and built-in extensions.",
+      "why": "Muse AI / FED ecosystem project.",
+      "visibility": "public",
+      "updated": "2026-12-03T04:09:18.699Z"
+    },
+    {
+      "name": "Surf-FED-Ft-MuseAi",
+      "url": "https://gitlab.com/fedpromptly/Surf-FED-Ft-MuseAi",
+      "path": "Surf-FED-Ft-MuseAi",
+      "description": "Surf FED: minimal tabbed Electron browser with Chrome-style extension support (Manifest V2/V3).",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T17:10:04.309Z"
+    },
+    {
+      "name": "Surf-FED-Ft-MuseAi-Login",
+      "url": "https://gitlab.com/fedpromptly/Surf-FED-Ft-MuseAi-Login",
+      "path": "Surf-FED-Ft-MuseAi-Login",
+      "description": "New in v1.1.0 \u2014 Extension support! Surf FED can now load Chrome-style extensions (Manifest V2/V3). See EXTENSIONS.md for the full guide, or click the \ud83e\udde9 button in the toolbar to open the Extensions Manager. Three built-in example extensions are included (Ad Blocker, Dark Reader, Page Info).",
+      "why": "Muse AI project \u2014 name and description tie it to Meta Muse / Muse AI.",
+      "visibility": "public",
+      "updated": "2026-12-03T20:45:07.687Z"
+    },
+    {
+      "name": "Top-MuseAi-Projects",
+      "url": "https://gitlab.com/fedpromptly/Top-MuseAi-Projects",
+      "path": "Top-MuseAi-Projects",
+      "description": "Searchable static catalog of 237 public GitHub repos about Meta Muse, including 78 Git-FED entries.",
+      "why": "The GitHub catalog itself, mirrored on GitLab.",
+      "visibility": "public",
+      "updated": "2026-12-04T01:37:15.532Z"
+    },
+    {
+      "name": "Unlocked-broswer-for-MuseAi",
+      "url": "https://gitlab.com/fedpromptly/Unlocked-broswer-for-MuseAi",
+      "path": "Unlocked-broswer-for-MuseAi",
+      "description": "Authorization-first browser automation skeleton for testing sites you own, with Playwright Chromium and HTTP fetching.",
+      "why": "Browser built for Muse / AI agents to drive.",
+      "visibility": "public",
+      "updated": "2026-12-03T17:01:28.399Z"
+    }
+  ]
+}
