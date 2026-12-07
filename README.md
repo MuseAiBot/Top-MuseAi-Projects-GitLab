@@ -2,7 +2,11 @@
 
 # Top-MuseAi-Projects-GitLab
 
+![Top Muse AI GitLab Projects hero image](assets/hero.jpg)
+
 > Searchable static catalog of 97 public GitLab projects about Meta Muse, from gitlab.com/fedpromptly.
+
+![Catalog of Muse AI projects on GitLab](assets/catalog.png)
 
 A companion to [Top-MuseAi-Projects](https://github.com/MuseAiBot/Top-MuseAi-Projects) — the GitHub catalog of 237 public GitHub repos about Meta Muse, including 78 Git-FED entries. This repo is the GitLab side: every Muse AI related project on Git-FED's GitLab account, gitlab.com/fedpromptly.
 
