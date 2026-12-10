@@ -1,0 +1,13 @@
+pages:
+  stage: deploy
+  script:
+    - mkdir -p public
+    - cp index.html public/index.html
+    - cp -r data public/data
+    - cp -r assets public/assets
+    - cp README.md public/README.md
+  artifacts:
+    paths:
+      - public
+  only:
+    - main
