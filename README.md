@@ -1,5 +1,7 @@
 # Top-MuseAi-Projects-GitLab
 
+![Top-MuseAi-Projects-GitLab](assets/hero.svg)
+
 ![Top Muse AI GitLab Projects hero image](assets/hero.jpg)
 
 > Searchable static catalog of 97 public GitLab projects about Meta Muse, from gitlab.com/fedpromptly.

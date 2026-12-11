@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: Top-MuseAi-Projects-GitLab
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Searchable static catalog of 97 public GitLab projects about Meta Muse, from gitlab.com/fedpromptly."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/Top-MuseAi-Projects-GitLab"
+url: "https://museaibot.github.io/Top-MuseAi-Projects-GitLab/"
+license: MIT
+keywords:
+  - museaiagent
+  - museaiagentic
+  - museaiagents
+  - museaibymeta
+  - museaichat
+  - museaicodes
+  - museaimeta
+  - museaimodel
